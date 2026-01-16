@@ -1,0 +1,368 @@
+{
+  "plans": [
+    {
+      "id": "plan_starter",
+      "name": "Starter",
+      "description": "For individuals getting started.",
+      "tagline": "Perfect for side projects",
+      "priceMonthly": 9,
+      "priceYearly": 90,
+      "features": [
+        "1 project",
+        "Basic analytics",
+        "Email support"
+      ],
+      "structuredFeatures": [
+        {
+          "id": "projects",
+          "name": "Projects",
+          "type": "limit",
+          "value": 1,
+          "unit": "projects",
+          "category": "Core"
+        },
+        {
+          "id": "analytics",
+          "name": "Analytics",
+          "type": "text",
+          "value": "Basic",
+          "category": "Features"
+        },
+        {
+          "id": "support",
+          "name": "Support",
+          "type": "text",
+          "value": "Email",
+          "category": "Support"
+        },
+        {
+          "id": "api_access",
+          "name": "API Access",
+          "type": "boolean",
+          "value": false,
+          "category": "Features"
+        },
+        {
+          "id": "team_seats",
+          "name": "Team seats",
+          "type": "limit",
+          "value": 1,
+          "unit": "seats",
+          "category": "Team"
+        }
+      ],
+      "isPopular": false,
+      "badgeType": null,
+      "branding": {
+        "accentColor": "#6366f1",
+        "iconName": "Zap"
+      },
+      "trialDays": 7,
+      "status": "active",
+      "sortOrder": 1,
+      "createdAt": "2024-01-01",
+      "updatedAt": "2024-01-01"
+    },
+    {
+      "id": "plan_pro",
+      "name": "Pro",
+      "description": "For pros who want more power.",
+      "tagline": "Most popular for growing teams",
+      "priceMonthly": 29,
+      "priceYearly": 290,
+      "features": [
+        "Unlimited projects",
+        "Advanced analytics",
+        "Priority support",
+        "Team invites (up to 5)"
+      ],
+      "structuredFeatures": [
+        {
+          "id": "projects",
+          "name": "Projects",
+          "type": "limit",
+          "value": -1,
+          "unit": "projects",
+          "category": "Core"
+        },
+        {
+          "id": "analytics",
+          "name": "Analytics",
+          "type": "text",
+          "value": "Advanced",
+          "category": "Features"
+        },
+        {
+          "id": "support",
+          "name": "Support",
+          "type": "text",
+          "value": "Priority",
+          "category": "Support"
+        },
+        {
+          "id": "api_access",
+          "name": "API Access",
+          "type": "boolean",
+          "value": true,
+          "category": "Features"
+        },
+        {
+          "id": "team_seats",
+          "name": "Team seats",
+          "type": "limit",
+          "value": 5,
+          "unit": "seats",
+          "category": "Team"
+        },
+        {
+          "id": "custom_domain",
+          "name": "Custom domain",
+          "type": "boolean",
+          "value": true,
+          "category": "Features"
+        }
+      ],
+      "isPopular": true,
+      "badgeType": "popular",
+      "branding": {
+        "accentColor": "#8b5cf6",
+        "iconName": "Crown"
+      },
+      "trialDays": 14,
+      "includesPlanId": "plan_starter",
+      "status": "active",
+      "sortOrder": 2,
+      "createdAt": "2024-01-01",
+      "updatedAt": "2024-01-01"
+    },
+    {
+      "id": "plan_studio",
+      "name": "Studio",
+      "description": "For studios and agencies.",
+      "tagline": "Best value for large teams",
+      "priceMonthly": 79,
+      "priceYearly": 790,
+      "features": [
+        "Unlimited projects",
+        "SLA support",
+        "Audit log",
+        "Team invites (unlimited)",
+        "SSO integration"
+      ],
+      "structuredFeatures": [
+        {
+          "id": "projects",
+          "name": "Projects",
+          "type": "limit",
+          "value": -1,
+          "unit": "projects",
+          "category": "Core"
+        },
+        {
+          "id": "analytics",
+          "name": "Analytics",
+          "type": "text",
+          "value": "Advanced + Reports",
+          "category": "Features"
+        },
+        {
+          "id": "support",
+          "name": "Support",
+          "type": "text",
+          "value": "SLA",
+          "category": "Support"
+        },
+        {
+          "id": "api_access",
+          "name": "API Access",
+          "type": "boolean",
+          "value": true,
+          "category": "Features"
+        },
+        {
+          "id": "team_seats",
+          "name": "Team seats",
+          "type": "limit",
+          "value": -1,
+          "unit": "seats",
+          "category": "Team"
+        },
+        {
+          "id": "custom_domain",
+          "name": "Custom domain",
+          "type": "boolean",
+          "value": true,
+          "category": "Features"
+        },
+        {
+          "id": "audit_log",
+          "name": "Audit log",
+          "type": "boolean",
+          "value": true,
+          "category": "Security"
+        },
+        {
+          "id": "sso",
+          "name": "SSO integration",
+          "type": "boolean",
+          "value": true,
+          "category": "Security"
+        }
+      ],
+      "isPopular": false,
+      "badgeType": "best_value",
+      "branding": {
+        "accentColor": "#f59e0b",
+        "iconName": "Building"
+      },
+      "trialDays": 14,
+      "includesPlanId": "plan_pro",
+      "status": "active",
+      "sortOrder": 3,
+      "createdAt": "2024-01-01",
+      "updatedAt": "2024-01-01"
+    },
+    {
+      "id": "plan_enterprise",
+      "name": "Enterprise",
+      "description": "Custom solutions for large organizations.",
+      "tagline": "Tailored for your needs",
+      "priceMonthly": 0,
+      "priceYearly": 0,
+      "features": [
+        "Everything in Studio",
+        "Dedicated account manager",
+        "Custom integrations",
+        "On-premise deployment",
+        "24/7 phone support"
+      ],
+      "structuredFeatures": [
+        {
+          "id": "projects",
+          "name": "Projects",
+          "type": "limit",
+          "value": -1,
+          "unit": "projects",
+          "category": "Core"
+        },
+        {
+          "id": "analytics",
+          "name": "Analytics",
+          "type": "text",
+          "value": "Custom",
+          "category": "Features"
+        },
+        {
+          "id": "support",
+          "name": "Support",
+          "type": "text",
+          "value": "24/7 Dedicated",
+          "category": "Support"
+        },
+        {
+          "id": "api_access",
+          "name": "API Access",
+          "type": "boolean",
+          "value": true,
+          "category": "Features"
+        },
+        {
+          "id": "team_seats",
+          "name": "Team seats",
+          "type": "limit",
+          "value": -1,
+          "unit": "seats",
+          "category": "Team"
+        },
+        {
+          "id": "custom_domain",
+          "name": "Custom domain",
+          "type": "boolean",
+          "value": true,
+          "category": "Features"
+        },
+        {
+          "id": "audit_log",
+          "name": "Audit log",
+          "type": "boolean",
+          "value": true,
+          "category": "Security"
+        },
+        {
+          "id": "sso",
+          "name": "SSO integration",
+          "type": "boolean",
+          "value": true,
+          "category": "Security"
+        },
+        {
+          "id": "custom_integrations",
+          "name": "Custom integrations",
+          "type": "boolean",
+          "value": true,
+          "category": "Features"
+        },
+        {
+          "id": "on_premise",
+          "name": "On-premise deployment",
+          "type": "boolean",
+          "value": true,
+          "category": "Security"
+        }
+      ],
+      "isPopular": false,
+      "badgeType": "enterprise",
+      "branding": {
+        "accentColor": "#0ea5e9",
+        "iconName": "Building2"
+      },
+      "includesPlanId": "plan_studio",
+      "status": "active",
+      "sortOrder": 4,
+      "createdAt": "2024-01-01",
+      "updatedAt": "2024-01-01"
+    }
+  ],
+  "profiles": [
+    {
+      "userId": "user_demo",
+      "planId": "plan_studio",
+      "subscriptionStatus": "active",
+      "billingCycle": "monthly",
+      "startedAt": "2024-01-01",
+      "renewalDate": "2026-02-10"
+    },
+    {
+      "userId": "admin_demo",
+      "planId": "plan_studio",
+      "subscriptionStatus": "active",
+      "billingCycle": "yearly",
+      "startedAt": "2024-01-01",
+      "renewalDate": "2025-01-01"
+    },
+    {
+      "userId": "user_alex",
+      "planId": "plan_starter",
+      "subscriptionStatus": "active",
+      "billingCycle": "monthly",
+      "startedAt": "2024-01-15",
+      "renewalDate": "2024-02-15",
+      "trialEndsAt": "2024-01-22",
+      "trialStartedAt": "2024-01-15"
+    }
+  ],
+  "users": [
+    {
+      "id": "admin_demo",
+      "label": "Admin Demo"
+    },
+    {
+      "id": "user_demo",
+      "label": "User Demo"
+    },
+    {
+      "id": "user_alex",
+      "label": "Alex (User)"
+    }
+  ]
+}
