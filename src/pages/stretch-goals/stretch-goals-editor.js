@@ -1,8 +1,8 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { createPageUrl } from "@/lib/utils";
-import { useStretchGoals } from "@/components/stretch-goals/useStretchGoals";
-import { GoalAdminList } from "@/components/stretch-goals/GoalAdminList";
+import { useStretchGoals } from "@/components/stretch-goals";
+import { GoalAdminList } from "@/components/stretch-goals/tooling";
 import { Button } from "@/components/ui/button";
 import { useStretchGoalsRole } from "@/lib/stretchGoalsRole";
 

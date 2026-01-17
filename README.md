@@ -196,25 +196,27 @@ Apply these to every module before shipping:
 ## Module TODO List
 
 ### Subscription Plan
-- [ ] Placement-ready (container-driven, dialog-safe)
-- [ ] Clarify component surface (pricing components vs admin/simulator “demo” components)
-- [ ] Storage isolation / namespacing (avoid collisions across pages)
+- [x] Placement-ready (container-driven, dialog-safe)
+- [x] Clarify component surface (pricing components vs admin/simulator "demo" components)
+- [x] Storage isolation / namespacing (avoid collisions across pages)
 
 ---
 
 ### Stretch Goals
-- [ ] Placement-ready (container-driven, dialog-safe)
-- [ ] Clarify component surface (plan components vs admin/simulator “demo” components)
-- [ ] Storage isolation / namespacing (avoid collisions across pages)
+- [x] Placement-ready (container-driven, dialog-safe)
+- [x] Clarify component surface (plan components vs admin/simulator "demo" components)
+- [x] Storage isolation / namespacing (avoid collisions across pages)
 
 ---
 
 ### Particle Canvas
+- [ ] Fix Canvas rendering on it's page. It doesn't.
 - [ ] When Image-Sampled is selected, it greys out the other color options. Could we do the same for Pixel-Perfect that greys out Particle Size and Density?
 - [ ] Right now all of the colors of the particles look muted, this is ecspecially noticable using the Image-Sampled option which looks like the colors darker than they should be. Could we help get the exact colors of the image-sample and add a brightness slider to adjust the brightness (just in case)?
-- [ ] File Refactor
+- [ ] File Refactor (Some files are too big and do too many things.)
 - [ ] Canvas Size Support (parent-driven sizing + ResizeObserver)
 - [ ] Placement-ready (container-driven, resize-aware, dialog-safe)
+- [ ] Add separate demo showing the particle canvas in a mock page, on a hero section, on a landing page, and a few other examples to show it's felxibility.
 
 ---
 
